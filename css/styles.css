@@ -283,13 +283,12 @@ nav a.active:hover {
 
 nav a span.nav-text {
     position: relative;
-    top: -25px;
+    top: -27px;
     left: -150vw;
     -webkit-transition: 0.7s ease all;
     -o-transition: 0.7s ease all;
     transition: 0.7s ease all;
-    padding: 8px;
-    padding-bottom: 7px;
+    padding: 7px;
     background-color: #231f20;
     color: white;
     white-space: nowrap;
@@ -419,10 +418,10 @@ main.index {
 
 #home-page img.mobile-only {
     position: relative;
-    left: 10px;
     top: 15vh;
     max-width: 70vw;
     margin: 0 auto;
+    height: 100%;
 }
 
 #atp {
@@ -444,65 +443,6 @@ main.index {
 
 .palmer-pic.mobile-only {
     height: auto;
-}
-
-/* Blog */
-
-.blog-post {
-    margin-bottom: 10px;
-    padding: 10px;
-    box-shadow: 0px 5px 5px #231f20;
-    background-color: #231f20;
-    color: white;
-}
-
-.blog-post hr {
-    width: 100% !important;
-    height: 1px !important;
-}
-
-.share-blog {
-    margin-top: -20px;
-    margin-bottom: -15px;
-    padding: 5px;
-}
-
-.share-blog a {
-    position: relative;
-    top: -15px;
-    color: white;
-    text-decoration: none;
-    transition: 0.3s ease all;
-    font-size: 15pt;
-    margin-right: 10px;
-}
-
-.share-blog a:hover {
-    opacity: 0.8;
-}
-
-/* Blog navigation buttons */
-a.navigate-result-buttons {
-    text-decoration: none;
-    color: RGBA(0, 0, 0, 0.7);
-    transition: all ease 0.2s;
-}
-
-a.navigate-result-buttons span {
-    position: relative;
-    top: 1px;
-}
-
-a.navigate-result-buttons:hover {
-    color: RGBA(0, 0, 0, 0.9);
-}
-
-a.navigate-result-buttons#next-page-button {
-    float: left;
-}
-
-a.navigate-result-buttons#next-page-button {
-    float: right;
 }
 
 /* Testimonials */
@@ -554,7 +494,7 @@ a.navigate-result-buttons#next-page-button {
 
 /* Contact */
 
-input[type=text], input[type=email], textarea[type=text], input[type=password], input[type=date], select {
+input[type=text], input[type=email], textarea[type=text], select {
     width: 100%;
     padding: 12px 20px;
     margin: 8px 0;
